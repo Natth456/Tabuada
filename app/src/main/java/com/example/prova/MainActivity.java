@@ -41,6 +41,6 @@ public class MainActivity extends AppCompatActivity {
                 intent.putExtra("VALOR", 3);
                 startActivity(intent);
             }
-        }
+        })
     ;}
 }

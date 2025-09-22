@@ -13,9 +13,31 @@
 
         <TextView
             android:id="@+id/textView3"
-            android:layout_width="326dp"
-            android:layout_height="744dp"
-            tools:layout_editor_absoluteX="48dp"
-            tools:layout_editor_absoluteY="87dp" />
+            android:layout_width="77dp"
+            android:layout_height="25dp"
+            android:layout_marginStart="190dp"
+            android:layout_marginTop="87dp"
+            android:layout_marginEnd="144dp"
+            android:layout_marginBottom="74dp"
+            android:scaleX="3"
+            android:scaleY="3"
+            android:text="TABUADA"
+            app:layout_constraintBottom_toTopOf="@+id/textView4"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="348dp"
+            android:layout_height="666dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginEnd="35dp"
+            android:layout_marginBottom="39dp"
+            android:text="TextView"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textView3" />
     </androidx.constraintlayout.widget.ConstraintLayout>
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
